@@ -13,6 +13,12 @@ Posle, on top of that, treba videti ostale feature, kao što je automatski poolo
 
 Sadašnja kola treba da su refaktorisana da imaju pool.
 
+## Lige
+
+Ideja liga je da postoji par poolova i da pobednici jednog poola prelaze u veći rang (pool), a ovi na dnu da ispadaju u niži rang. Verovatno bi ovo bilo besplatno, a nagrada ne znam šta je - bedž neki, možda igranje u pare
+
+
+
 # ingestion rezultata
 
 Rezultati se povlače iz nekog online servisa koji se odabere.
